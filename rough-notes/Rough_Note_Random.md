@@ -70,3 +70,13 @@ Attempt to understand GPT-2 e2e -> https://www.llm-visualized.com/
    - normalization using mean and variance.
    - elementwise multiplication by a layer level learned parameter gamma
    - elementwise addition by another layer level learned parameter beta
+
+MLP
+superposition
+sparse autoencoders
+
+dot product - magnitude matters along with direction
+cosine similarity - only direction matters
+Euclidean distance - only geographical distance matters
+
+why dot product over Euclidean distance in unembedding process?
